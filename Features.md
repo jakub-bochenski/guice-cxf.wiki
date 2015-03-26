@@ -1,4 +1,4 @@
-#summary List of provided features
+#List of provided features
 
 Guice-CXF lets you use a EDSL to easily configure CXF JAX-RS module.
 
