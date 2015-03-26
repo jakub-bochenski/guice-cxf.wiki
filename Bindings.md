@@ -1,5 +1,4 @@
-#summary Overview of resulting bindings
- 
+
 The most important binding provided by the CXFModule is the `JAXRSServerFactoryBean`. You can use it to easily create a server by doing `injector.getInstance(JAXRSServerFactoryBean.class).create()`
 
 A set of `ResourceProvider`s will be bound using the multibinder.
