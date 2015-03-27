@@ -119,4 +119,4 @@ Guice will then take care of implementing the locator method for you, using AOP.
 
 The server has to be started manually, this might be a bit cumbersome, however it will save you from running into this [bug](http://code.google.com/p/google-guice/issues/detail?id=183).
 
-See the [Bindings] page for a list of resulting bindings.
+See the [[Bindings]] page for a list of resulting bindings.
